@@ -1,5 +1,16 @@
 # Squad page
 
+* :mag_right: [Analyseren](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/1.-Analyseren)
+
+* :clipboard: [Ontwerpen](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/2.-Ontwerpen)
+
+* :wrench: [Bouwen](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/3.-Bouwen)
+
+* :gem: [Integreren](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/4.-Integreren)
+
+* :interrobang: [Testen](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/5.-Testen)
+
+***
 
 ### Definitions of Done
 Focus sprint 13 - Je hebt al een basis social network voor jouw squad. Breid dit social network uit naar een platform waarop de tribe members elkaar kunnen vinden en ondersteunen. In ieder geval gedurende het begin van jullie carriere als frontend designer & developer.
@@ -16,21 +27,8 @@ De focus ligt op team building, samenwerken en hoe je frameworks inzet om een ge
 
 
 
-***
+### Bronnen
 
-
-
-* :mag_right: [Analyseren](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/1.-Analyseren)
-
-* :clipboard: [Ontwerpen](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/2.-Ontwerpen)
-
-* :wrench: [Bouwen](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/3.-Bouwen)
-
-* :gem: [Integreren](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/4.-Integreren)
-
-* :interrobang: [Testen](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/5.-Testen)
-
-
-
-
-
+* [Pinterest.com](https://nl.pinterest.com/)
+* [Dribble.com](https://dribbble.com/Marwahxx/collections/6784025-Rubber-Hose)
+* [Figma.com](https://www.figma.com/file/lAsWm7xVXpMeN2DcTUPozN/Untitled?type=design&node-id=0-1&mode=design&t=7nFhMFQcl127rr3a-0)
