@@ -29,4 +29,9 @@ De focus ligt op team building, samenwerken en hoe je frameworks inzet om een ge
 
 * :gem: [Integreren](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/4.-Integreren)
 
-* :interrobang: [Testen](https://github.com/Tolga1999/your-tribe-for-life-squad-page/wiki/5.-Testen)
+* :interrobang: [Testen](https:/
+
+
+
+
+
